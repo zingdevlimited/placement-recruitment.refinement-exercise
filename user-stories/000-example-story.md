@@ -1,8 +1,7 @@
 # User Story: [Title]
 
 **Story ID:** US-000  
-**Priority:** [High/Medium/Low]  
-**Status:** [Draft/Ready/In Progress/Done]  
+**Sprint:** [Sprint Number or Name]
 **Estimated Effort:** [Story Points or Time]
 
 ---

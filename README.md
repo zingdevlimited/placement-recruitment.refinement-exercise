@@ -4,6 +4,10 @@
 
 This exercise is designed for teams to collaborate on refining user stories based on customer requirements. You will work together to break down the provided requirements into well-defined, actionable user stories.
 
+We've included a sample customer requirements document and an example user story template to guide you through the process. We're not expecting you to have prior knowledge of any specific technologies; focus instead on the process of refinement and collaboration.
+
+There are likely more requirements here than you will have time to refine, so focus on quality over quantity. Aim to produce a set of clear, concise user stories that can be easily understood and implemented.
+
 ## Your Task
 
 1. **Review the Customer Requirements**  
@@ -19,9 +23,12 @@ This exercise is designed for teams to collaborate on refining user stories base
 3. **Create User Stories**  
    Write user stories following the template provided in [`example-story.md`](./user-stories/000-example-story.md). Each story should be clear, concise, and testable.
 
+4. **Group User Stories Into Sprints**
+   Consider how you would approach organizing these stories into sprints for development. While you don't need to create a full sprint plan, think about which stories could logically be grouped together based on dependencies and priorities.
+
 ## Expected Output
 
-- A collection of user stories (as markdown files) that collectively cover all the features described in the customer requirements.
+- A collection of user stories (as markdown files) that cover all the features described in the customer requirements.
 - Each user story should follow the provided template format
 
 Once you've completed the exercise, you'll have a chance to present back to us your refined user stories, and we'll discuss your approach and reasoning.
