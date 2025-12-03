@@ -52,6 +52,11 @@
 
 - Add any questions or discussion points here
 
+### Risks and Unknowns
+
+- Identify potential risks or unknowns related to this story
+- Mitigation strategies if applicable
+
 ### Additional Context
 
 - Links to designs, documentation, or related resources
