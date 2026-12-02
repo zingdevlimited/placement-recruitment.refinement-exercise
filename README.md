@@ -8,6 +8,8 @@ We've included a sample customer requirements document and an example user story
 
 There are likely more requirements here than you will have time to refine, so focus on quality over quantity. Aim to produce a set of clear, concise user stories that can be easily understood and implemented.
 
+> **AI disclaimer:** Please do not use AI tools for this exercise
+
 ## Your Task
 
 1. **Review the Customer Requirements**  
