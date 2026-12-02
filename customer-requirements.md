@@ -18,6 +18,7 @@ To achieve the above business objectives, Zing Burgers has outlined the followin
 4. **Analytics and Reporting**: The system should provide analytics and reporting features to track the performance of campaigns, including open rates, click-through rates, and conversion rates.
 5. **Integration with Loyalty Program**: The messaging system must integrate with Zing Burgers' existing loyalty program to ensure that exclusive offers are sent to the right customers.
 6. **Feedback Collection**: The system should include features for collecting customer feedback through surveys or quick polls via SMS and WhatsApp.
+7. **Phone Numbers and Regulatory Approvals**: The business must acquire messaging phone numbers and complete any required regulatory registrations or approvals before using the relevant messaging channels. These processes may take several weeks.
 
 ## Where We Fit In
 As the solution provider, we will play a crucial role in helping Zing Burgers achieve their business objectives by delivering a robust and scalable messaging platform. Our responsibilities will include:
@@ -25,7 +26,7 @@ As the solution provider, we will play a crucial role in helping Zing Burgers ac
 2. **Campaign Management**: Providing tools for Zing Burgers to create, schedule, and manage their promotional campaigns effectively.
 3. **Data Integration**: Ensuring seamless integration with Zing Burgers' loyalty program and customer database for personalized messaging.
 4. **Analytics Dashboard**: Developing an analytics dashboard that offers insights into campaign performance and customer engagement.
-5. **Compliance and Security**: Ensuring that the messaging system complies with relevant regulations and maintains high standards of data security and privacy.
+5. **Compliance and Security**: Supporting the customer with phone number acquisitions and any required regulatory approvals, while ensuring that the messaging system complies with relevant regulations and maintains high standards of data security and privacy.
 
 ## Key Features
 
